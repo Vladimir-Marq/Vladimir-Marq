@@ -1,5 +1,5 @@
 ```
-### Hey, I'm Vladimir 👋
+Hey, I'm Vladimir 👋
 
 Software Developer II at Tyson Foods — building enterprise integrations
 that connect SAP, .NET systems, and cloud data pipelines at scale.
