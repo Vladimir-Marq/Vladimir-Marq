@@ -1,16 +1,57 @@
-## Hi there 👋
+```
+### Hey, I'm Vladimir 👋
 
-<!--
-**Vladimir-Marq/Vladimir-Marq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer II at Tyson Foods — building enterprise integrations
+that connect SAP, .NET systems, and cloud data pipelines at scale.
 
-Here are some ideas to get you started:
+Remote from Torreón, México · collaborating with global teams · CS student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+╔══════════════════════════════════════════════════════════════╗
+║                         STACK                                ║
+╠══════════════════════════════════════════════════════════════╣
+║  Backend      │ C# · ASP.NET Core · Node.js · Python         ║
+║               │ Java (Android Studio) · Groovy               ║
+║  SAP          │ RFC · S/4HANA · ABAP · MDG                   ║
+║  Mobile       │ Flutter                                      ║
+║  Data         │ SQL Server · BigQuery                        ║
+║  DevOps       │ GitLab CI/CD · IIS · Red Hat · Windows Server║
+╚══════════════════════════════════════════════════════════════╝
+
+╔══════════════════════════════════════════════════════════════╗
+║                       CURRENTLY                              ║
+╠══════════════════════════════════════════════════════════════╣
+║  → Integrating SAP with enterprise systems at scale          ║
+║  → Maintaining and supporting Linux (Red Hat) &              ║
+║    Windows Server infrastructure                             ║
+║  → Studying CS while shipping production code                ║
+║                                                              ║
+║  Cooking something new...                                    ║
+║                                                              ║
+║   ███╗   ███╗███████╗██████╗ ██╗   ██╗██╗      █████╗        ║
+║   ████╗ ████║██╔════╝██╔══██╗██║   ██║██║     ██╔══██╗       ║
+║   ██╔████╔██║█████╗  ██║  ██║██║   ██║██║     ███████║       ║
+║   ██║╚██╔╝██║██╔══╝  ██║  ██║██║   ██║██║     ██╔══██║       ║
+║   ██║ ╚═╝ ██║███████╗██████╔╝╚██████╔╝███████╗██║  ██║       ║
+║   ╚═╝     ╚═╝╚══════╝╚═════╝  ╚═════╝ ╚══════╝╚═╝  ╚═╝       ║
+║                        P R O J E C T                         ║
+║                      [ IN PROGRESS ]                         ║
+╚══════════════════════════════════════════════════════════════╝
+
+╔══════════════════════════════════════════════════════════════╗
+║                    OUTSIDE THE TERMINAL                      ║
+╠══════════════════════════════════════════════════════════════╣
+║                                                              ║
+║  \m/ Metal — progressive · symphonic · power                 ║
+║                                                              ║
+║  Audiophile gear  →  FiiO KA15 · FT1 · Tidal HiFi            ║
+║                                                              ║
+║  Currently playing:                                          ║
+║                                                              ║
+║   ██╗  ██╗ █████╗ ██╗      ██████╗                           ║
+║   ██║  ██║██╔══██╗██║     ██╔═══██╗                          ║
+║   ███████║███████║██║     ██║   ██║                          ║
+║   ██╔══██║██╔══██║██║     ██║   ██║                          ║
+║   ██║  ██║██║  ██║███████╗╚██████╔╝                          ║
+║   ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝ ╚═════╝                           ║      
+╚══════════════════════════════════════════════════════════════╝
+```
